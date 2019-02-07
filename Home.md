@@ -11,5 +11,6 @@ Mappercore is a visualization system designed for people with academic backgroun
 
 We write a tutorial of how to create a Mapper visualization of an artificial dataset.
 
+- [[Installation|install]]
 - [[Setup Development Environment|setup-env]]
 - [[Mapper Example|mapper-example]]
