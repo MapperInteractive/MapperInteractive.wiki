@@ -7,10 +7,15 @@ Mappercore is a visualization system designed for people with academic backgroun
 - [[Live Demos|live-demos]]
 - [[Technology Stack|technology-stack]]
 
-# Quick Start
+# User Guides
 
-We write a tutorial of how to create a Mapper visualization of an artificial dataset.
+For users who need generate visualization of Mapper output.
 
 - [[Installation|Install-MapperCore]]
+
+# Developer Guides
+
+For users who want to modify MapperCore.
+
 - [[Setup Development Environment|setup-env]]
 - [[Mapper Example|mapper-example]]
