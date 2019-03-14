@@ -47,7 +47,7 @@ We first create a block instance
 ```
 let block = require("blocks/ColorFunctions");
 let config = {
-    "values": [
+    "functions": [
       {
         name: "Max Dimension",
         func: function(node) { return Math.max(node["height"], node["width"]); }
@@ -61,6 +61,3 @@ let config = {
 ```
 
  
-let config = {
-   "functions"
- }
