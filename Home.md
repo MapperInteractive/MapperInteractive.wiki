@@ -13,6 +13,10 @@ For users who need generate visualization of Mapper output.
 
 - [[Installation|Install-MapperCore]]
 
+## Blocks
+
+- [[Color Functions Block]]
+
 # Developer Guides
 
 For users who want to modify MapperCore.
